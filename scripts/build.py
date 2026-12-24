@@ -53,8 +53,6 @@ STACK = [
 THEMES = {
     'dark': dict(bg='#07061a', card='#0e0d24', line='#2a2850', text='#f4f4ff', muted='#a3a6c8', chip='#191838',
                  cat='#17162e', cat_line='#6d6aa8', ear='#5b4a8a', c1='#22d3ee', c2='#3b82f6', c3='#a855f7', glow='.38'),
-    'light': dict(bg='#f7f8ff', card='#ffffff', line='#d9dcf0', text='#14132b', muted='#565a7c', chip='#eef0fc',
-                  cat='#1b1a2e', cat_line='#1b1a2e', ear='#6d5b9c', c1='#0891b2', c2='#2563eb', c3='#9333ea', glow='.16'),
 }
 SANS = "-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif"
 MONO = "ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace"
