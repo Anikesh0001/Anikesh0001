@@ -14,13 +14,15 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 USER = 'Anikesh0001'
 MIN_STARS = 100  # Leaves out class and test repositories.
-MAX_PRS_PER_REPO = 3
+MAX_PRS_PER_REPO = 4
 
 # Plain descriptions of merged pull requests. Others are listed with their title.
 SUMMARIES = {
     'django-guardian/django-guardian#1059': 'Stop a global permission on one model from exposing the objects of another',
     'django-guardian/django-guardian#1058': 'Accept any of the required permissions in the global check when `any_perm` is set',
     'django-guardian/django-guardian#1057': 'Fix batched cleanup that skipped orphaned permission rows',
+    'AlaSQL/alasql#3323': 'Name the right table in `FOREIGN KEY` errors after a rename',
+    'AlaSQL/alasql#3322': 'Stop an index on an expression from overwriting the global variable `y`',
     'AlaSQL/alasql#2620': 'Recompile cached statements and views after any schema change',
     'AlaSQL/alasql#2614': 'Create the index declared inside `CREATE TABLE`',
     'AlaSQL/alasql#2611': 'Fix wrong `UNION`, `INTERSECT` and `EXCEPT` results with `ORDER BY`',

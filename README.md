@@ -16,11 +16,12 @@ I work on Python backend services for DataWeave's Digital Shelf Analytics platfo
 
 <!-- prs:start -->
 
-**[AlaSQL/alasql](https://github.com/AlaSQL/alasql)** &nbsp;★ 7.3k &nbsp;·&nbsp; 5 merged
+**[AlaSQL/alasql](https://github.com/AlaSQL/alasql)** &nbsp;★ 7.3k &nbsp;·&nbsp; 7 merged
 
+- Name the right table in `FOREIGN KEY` errors after a rename ([#3323](https://github.com/AlaSQL/alasql/pull/3323))
+- Stop an index on an expression from overwriting the global variable `y` ([#3322](https://github.com/AlaSQL/alasql/pull/3322))
 - Recompile cached statements and views after any schema change ([#2620](https://github.com/AlaSQL/alasql/pull/2620))
 - Create the index declared inside `CREATE TABLE` ([#2614](https://github.com/AlaSQL/alasql/pull/2614))
-- Fix wrong `UNION`, `INTERSECT` and `EXCEPT` results with `ORDER BY` ([#2611](https://github.com/AlaSQL/alasql/pull/2611))
 
 **[django-guardian/django-guardian](https://github.com/django-guardian/django-guardian)** &nbsp;★ 3.9k &nbsp;·&nbsp; 3 merged
 
@@ -33,6 +34,12 @@ I work on Python backend services for DataWeave's Digital Shelf Analytics platfo
 [See all merged pull requests](https://github.com/pulls?q=is%3Apr+author%3AAnikesh0001+is%3Amerged+-user%3AAnikesh0001)
 
 ## Projects
+
+<p align="center">
+  <a href="https://github.com/Anikesh0001/rewind-extension"><img src="https://raw.githubusercontent.com/Anikesh0001/rewind-extension/main/docs/time-scrub.gif" width="640" alt="Rewind: a web page runs backwards to the moment of an error, and a failing test for it appears"></a>
+</p>
+
+**[Rewind](https://github.com/Anikesh0001/rewind-extension)** is a Chrome extension that keeps the last two minutes of a tab. Hold a key to run the page backwards, let go on the bug, and get a Playwright test that fails because of it. Everything stays on your computer.
 
 <p align="center">
   <a href="https://github.com/Anikesh0001/Trading-Agent"><img src="assets/trading-agent-dark.svg" width="400" alt="Trading Agent: stock research and paper trading for the Indian market"></a>
